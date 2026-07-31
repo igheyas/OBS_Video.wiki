@@ -1,0 +1,10 @@
+Welcome to the OBS_Video wiki!
+<img width="1426" height="562" alt="image" src="https://github.com/user-attachments/assets/dff33d5d-2bff-4943-a813-94b426730d5c" />
+
+
+<img width="1234" height="412" alt="image" src="https://github.com/user-attachments/assets/dd338939-867d-4613-8c8e-539454c025e0" />
+
+<img width="1166" height="454" alt="image" src="https://github.com/user-attachments/assets/251975e7-dfd3-4c1c-9660-abe731c2568c" />
+<img width="1180" height="430" alt="image" src="https://github.com/user-attachments/assets/e2176de1-0f8c-4cff-9c31-766f5c8d3bac" />
+<img width="1430" height="428" alt="image" src="https://github.com/user-attachments/assets/accacdbb-6bc1-4b65-adb4-a339949e8b30" />
+<img width="1284" height="680" alt="image" src="https://github.com/user-attachments/assets/83e4ef61-9814-4c25-b596-072e0271a11f" />
