@@ -1,5 +1,6 @@
 
 <img width="1730" height="446" alt="image" src="https://github.com/user-attachments/assets/e9f2b27d-60a1-4759-ad93-1e412ed496da" />
+<img width="1916" height="1052" alt="image" src="https://github.com/user-attachments/assets/69bb6632-624b-4fe8-ad89-e56f7f57fcec" />
 
 
 Welcome to the OBS_Video wiki!
